@@ -1,0 +1,234 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Header from '../../components/Header.astro';
+import Footer from '../../components/Footer.astro';
+
+const posts = (await getCollection('blog', ({ data }) => !data.draft))
+  .sort(
+    (a, b) =>
+      b.data.publishDate.getTime() - a.data.publishDate.getTime()
+  );
+
+const title = 'Behavior Made Resources | ABA Practice Management';
+const description =
+  'Practical resources for ABA practice owners, BCBAs, RBTs, and operations teams on scheduling, clinical workflows, supervision, documentation, billing readiness, and growing an ABA practice.';
+const canonical = 'https://behaviormade.com/blog/';
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  canonical={canonical}
+>
+  <Header />
+
+  <main>
+    <section class="resource-hero">
+      <div class="wrap">
+        <p class="kicker">Behavior Made Resources</p>
+        <h1>The operational side of ABA, without pretending it isn't complicated.</h1>
+        <p class="lead">
+          Practical ideas from people who have lived inside the schedules,
+          authorizations, supervision, documentation, staffing, and systems
+          that keep an ABA practice moving.
+        </p>
+      </div>
+    </section>
+
+    <section class="resource-list">
+      <div class="wrap">
+        <div class="resource-heading">
+          <div>
+            <p class="kicker">Latest</p>
+            <h2>From the field</h2>
+          </div>
+          <p>
+            Built for ABA practice owners, clinical leaders, supervisors,
+            and the people keeping operations stitched together.
+          </p>
+        </div>
+
+        <div class="post-grid">
+          {posts.map((post) => (
+            <article class="post-card">
+              <div class="post-meta">
+                <span>{post.data.topic}</span>
+                <time datetime={post.data.publishDate.toISOString()}>
+                  {post.data.publishDate.toLocaleDateString('en-US', {
+                    timeZone: 'UTC',
+                    month: 'short',
+                    day: 'numeric',
+                    year: 'numeric',
+                  })}
+                </time>
+              </div>
+
+              <h3>
+                <a href={`/blog/${post.id}/`}>{post.data.title}</a>
+              </h3>
+
+              <p>{post.data.description}</p>
+
+              {post.data.credentials.length > 0 && (
+                <div class="tags">
+                  {post.data.credentials.map((credential) => (
+                    <span>{credential}</span>
+                  ))}
+                </div>
+              )}
+
+              <a class="read" href={`/blog/${post.id}/`}>
+                Read article →
+              </a>
+            </article>
+          ))}
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <Footer />
+</BaseLayout>
+
+<style>
+  .resource-hero{
+    background:linear-gradient(135deg,var(--mint),#fff 62%,var(--warm));
+    padding:92px 0 84px;
+  }
+
+  .resource-hero h1{
+    font-size:clamp(3rem,7vw,6.1rem);
+    line-height:.94;
+    letter-spacing:-.06em;
+    max-width:1050px;
+    margin:12px 0 24px;
+  }
+
+  .resource-hero .lead{
+    font-size:1.2rem;
+    color:var(--muted);
+    max-width:800px;
+  }
+
+  .kicker{
+    color:var(--deep);
+    text-transform:uppercase;
+    letter-spacing:.08em;
+    font-size:.8rem;
+    font-weight:850;
+    margin:0;
+  }
+
+  .resource-list{
+    padding:80px 0 100px;
+  }
+
+  .resource-heading{
+    display:flex;
+    justify-content:space-between;
+    align-items:end;
+    gap:40px;
+    margin-bottom:32px;
+  }
+
+  .resource-heading h2{
+    font-size:clamp(2.2rem,4vw,3.7rem);
+    line-height:1;
+    letter-spacing:-.04em;
+    margin:8px 0 0;
+  }
+
+  .resource-heading > p{
+    color:var(--muted);
+    max-width:480px;
+    margin:0;
+  }
+
+  .post-grid{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:20px;
+  }
+
+  .post-card{
+    border:1px solid var(--line);
+    border-radius:24px;
+    padding:30px;
+    background:#fff;
+  }
+
+  .post-card:first-child:nth-last-child(odd){
+    grid-column:1 / -1;
+  }
+
+  .post-meta{
+    display:flex;
+    justify-content:space-between;
+    gap:16px;
+    color:var(--muted);
+    font-size:.82rem;
+    font-weight:750;
+  }
+
+  .post-meta span{
+    color:var(--deep);
+  }
+
+  .post-card h3{
+    font-size:1.65rem;
+    line-height:1.12;
+    letter-spacing:-.025em;
+    margin:20px 0 12px;
+  }
+
+  .post-card h3 a{
+    text-decoration:none;
+  }
+
+  .post-card > p{
+    color:var(--muted);
+  }
+
+  .tags{
+    display:flex;
+    flex-wrap:wrap;
+    gap:7px;
+    margin:20px 0;
+  }
+
+  .tags span{
+    background:var(--mint);
+    color:var(--deep);
+    border-radius:999px;
+    padding:6px 9px;
+    font-size:.76rem;
+    font-weight:800;
+  }
+
+  .read{
+    display:inline-block;
+    margin-top:8px;
+    color:var(--deep);
+    font-weight:850;
+    text-decoration:none;
+  }
+
+  @media(max-width:760px){
+    .resource-hero{
+      padding:64px 0;
+    }
+
+    .resource-heading{
+      display:block;
+    }
+
+    .resource-heading > p{
+      margin-top:18px;
+    }
+
+    .post-grid{
+      grid-template-columns:1fr;
+    }
+  }
+</style>

@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://behaviormade.com/sitemap.xml
+Sitemap: https://behaviormade.com/sitemap-index.xml
