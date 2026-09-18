@@ -1,0 +1,458 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+
+const title = 'ABA Practice Management Software | Behavior Made';
+
+const description =
+  'Behavior Made is ABA practice management software built by ABA practice owners for growing practices. Connect scheduling, ABA data collection, RBT session notes, BCBA supervision, authorization tracking, billing readiness, staff workflows, and parent communication in one platform.';
+
+const canonical = 'https://behaviormade.com/';
+
+const schema = {
+  '@context': 'https://schema.org',
+  '@type': 'SoftwareApplication',
+  name: 'Behavior Made',
+  url: 'https://behaviormade.com/',
+  applicationCategory: 'BusinessApplication',
+  applicationSubCategory: 'ABA Practice Management Software',
+  operatingSystem: 'Web',
+  description:
+    'ABA practice management software for growing ABA practices, connecting scheduling, clinical data collection, session documentation, supervision, authorization tracking, billing readiness, staff workflows, and parent communication.',
+  audience: {
+    '@type': 'Audience',
+    audienceType:
+      'ABA practice owners, BCBAs, RBTs, clinical directors, schedulers, and ABA operations teams'
+  },
+  publisher: {
+    '@type': 'Organization',
+    name: 'Behavior Made',
+    url: 'https://behaviormade.com/'
+  }
+};
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  canonical={canonical}
+  schema={schema}
+>
+  <Header home={true} />
+
+<main id="top">
+<section class="hero wrap">
+  <div>
+    <span class="pill">Private Beta Opening Soon</span>
+    <p class="kicker" style="margin-top:20px">ABA Practice Management Software</p>
+    <h1>Run your ABA practice.<br>Not your software.</h1>
+    <p class="hero-owner">Built by ABA practice owners who got tired of the same things you're tired of.</p>
+    <p class="hero-copy">Scheduling changes. Authorization tracking. Documentation. Supervision. Staff logistics. Billing problems that somehow become your problem. Behavior Made connects the work your practice is already doing so your team spends less time copying, fixing, hunting, and rebuilding information the system should already know.</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="#beta">Join the Beta</a>
+      <a class="btn btn-secondary" href="https://app.behaviormade.com">Already a partner? Log in</a>
+    </div>
+    <p class="micro">Less clicking. Less copying. Less fixing.</p>
+  </div>
+  <div class="hero-visual">
+    <div class="hero-image-wrap">
+      <img class="hero-image" src="/images/behavior-made-office.jpg" alt="Therapist working with a child in a bright ABA clinic setting">
+    </div>
+    <div class="hero-tag"><strong>Built from inside an ABA practice.</strong><br>Built for the problems we had to solve ourselves.</div>
+  </div>
+</section>
+
+<section class="owner-pain" id="why">
+  <div class="wrap owner-grid">
+    <div>
+      <p class="kicker">If you own an ABA practice, you know</p>
+      <h2>The spreadsheet is never just one spreadsheet.</h2>
+      <p class="lead">Staff trackers. Authorization trackers. Credential trackers. Supervision logs. Coverage sheets. Payroll calculations. Lists telling you where the other lists live.</p>
+      <p class="pain-footer">Excel is excellent at being Excel. It just shouldn't have to be your practice-management system.</p>
+    </div>
+    <div class="pain-list">
+      <div class="pain-card">Someone called out at 6:12 AM.</div>
+      <div class="pain-card">An authorization is running low and nobody noticed until Thursday.</div>
+      <div class="pain-card">The BCBA documented supervision, updated programming, and then typed half of it again.</div>
+      <div class="pain-card">Payroll wants an answer. Billing wants an answer. A parent wants an answer.</div>
+      <div class="pain-card">Your coffee has been cold since 8:17.</div>
+    </div>
+  </div>
+</section>
+
+<section class="grow">
+  <div class="wrap grow-grid">
+    <div>
+      <p class="kicker">Built for growing practices</p>
+      <h2>Being a small shop shouldn't mean settling for a small system.</h2>
+      <p class="lead">Growing ABA practices need real infrastructure too. You shouldn't have to choose between disconnected spreadsheets and enterprise software priced for an organization ten times your size.</p>
+    </div>
+    <div class="quote-card">Powerful enough to run the work that matters now, <strong>structured to grow with you without eating your margin.</strong></div>
+  </div>
+</section>
+
+<section id="platform">
+  <div class="wrap">
+    <p class="kicker">One practice. One connected workflow.</p>
+    <h2>These aren't six separate jobs.</h2>
+    <p class="lead">They're six parts of the same service. Behavior Made is designed to keep the information connected as the work moves through your practice.</p>
+    <div class="platform-grid">
+      <div class="feature"><span class="num">01</span><h3>ABA Scheduling</h3><p>Connect the client, provider, service, time, staff availability, and authorization context before the session starts.</p></div>
+      <div class="feature"><span class="num">02</span><h3>ABA Data Collection</h3><p>Keep programs, targets, behaviors, procedures, baseline, mastery, and session data connected.</p></div>
+      <div class="feature"><span class="num">03</span><h3>BCBA Supervision</h3><p>Give supervisors a workspace built around the clinical work happening during supervision, including observation and IOA workflows.</p></div>
+      <div class="feature"><span class="num">04</span><h3>RBT Session Notes</h3><p>Start documentation with structured session context and the actual ABA data already collected, not another empty box.</p></div>
+      <div class="feature"><span class="num">05</span><h3>Authorization Tracking</h3><p>Keep approved ABA services, utilization, remaining units, and expiration dates close to the work consuming them.</p></div>
+      <div class="feature"><span class="num">06</span><h3>ABA Billing Readiness</h3><p>Catch service, authorization, documentation, and billing-rule problems upstream before they become expensive surprises.</p></div>
+    </div>
+  </div>
+</section>
+
+
+<section class="owner-pain" id="parent-portal">
+  <div class="wrap owner-grid">
+    <div>
+      <p class="kicker">Parent portal + communication</p>
+      <h2>Give families visibility without making your team become the schedule hotline.</h2>
+      <p class="lead">Behavior Made gives parents and caregivers a clear place to see schedules, review session information, and communicate with their care team while keeping that communication connected to the practice.</p>
+      <p class="pain-footer">Less “Who is coming today?” More shared visibility.</p>
+    </div>
+    <div class="pain-list">
+      <div class="pain-card">See upcoming client schedules in one place.</div>
+      <div class="pain-card">Keep parent communication connected to the care team.</div>
+      <div class="pain-card">Reduce schedule updates scattered across texts, calls, and spreadsheets.</div>
+      <div class="pain-card">Build toward a parent portal that supports the same connected workflow as the rest of the practice.</div>
+    </div>
+  </div>
+</section>
+
+<section class="bixly">
+  <div class="wrap bixly-grid">
+    <div>
+      <p class="kicker">Bixly + documentation</p>
+      <h2>Save your RBTs their valuable time without sacrificing note quality.</h2>
+      <p class="lead">Bixly drafts session notes from the session context and data your team already collected. Your clinician reviews, edits, and submits instead of rebuilding the session from scratch after the billable work is over.</p>
+      <div class="checks">
+        <div class="check">Draft from real session context and collected data.</div>
+        <div class="check">Keep the note editable while the session is still in draft.</div>
+        <div class="check">Reduce the documentation burden created by indirect-pay restrictions.</div>
+        <div class="check">Keep the clinician responsible for review and final submission.</div>
+      </div>
+    </div>
+    <div class="phone-stage">
+      <div>
+        <div class="phone">
+          <div class="phone-screen" aria-label="Mobile Behavior Made session note example">
+            <div class="phone-notch"></div>
+            <div class="mobile-note-head">Session Notes</div>
+            <div class="mobile-note-sub">Keep notes editable while the session stays in draft.</div>
+            <div class="mobile-note-label">Session context</div>
+            <div class="mobile-note-context">Bixly drafts the note from the actual session data your RBT collected, along with the session context.</div>
+            <button class="mobile-bixly-btn" type="button">🦫 Generate with Bixly</button>
+            <div class="mobile-note-box">
+              Using the data collected during this session, Bixly drafts the note around the programs run, targets addressed, behavior data, and the client's recorded responses. The RBT reviews and edits the draft before submission.
+            </div>
+            <div class="mobile-note-foot">Bixly created this draft. Review and edit it before submitting the session.</div>
+          </div>
+        </div>
+        <div class="phone-callout"><strong>Generated from actual collected data.</strong><br>Bixly uses what the RBT recorded during the session to build the draft, then the RBT reviews and submits.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="overview">
+  <div class="wrap">
+    <p class="kicker">Practice overview</p>
+    <h2>See what needs your attention before it becomes your afternoon.</h2>
+    <p class="lead">A useful dashboard shouldn't congratulate you for having data. It should tell you where to look next.</p>
+
+    <div class="overview-shell">
+      <div class="overview-top">
+        <div class="overview-title">
+          <h3>Live operational and revenue-cycle health</h3>
+          <p>Illustrative sample data for the Behavior Made dashboard.</p>
+        </div>
+        <div class="small">This month • Updated just now</div>
+      </div>
+
+      <div class="kpis">
+        <div class="kpi">
+          <div class="kpi-label">Payer Collections</div>
+          <div class="kpi-value">$312,450</div>
+          <div class="good">↑ 21.8% vs last month</div>
+          <div class="small">93% of billed</div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-label">Outstanding A/R</div>
+          <div class="kpi-value">$9,870</div>
+          <div class="good">↓ 14.7% vs last month</div>
+          <div class="small">3 awaiting response</div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-label">Authorization Health</div>
+          <div class="kpi-value">97</div>
+          <div class="watch">1 needs watching • <span class="good">0 critical</span></div>
+          <div class="small">99% of sessions currently authorized</div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-label">Active Operations</div>
+          <div class="kpi-value">52</div>
+          <div class="small">active clients • 74 staff</div>
+          <div class="good">96% billable utilization</div>
+        </div>
+      </div>
+
+      <div class="statusbar">
+        <div><strong>Overall picture: strong, with one item to watch.</strong><br><span>Collections are up, A/R is down, and one authorization needs attention before it becomes critical.</span></div>
+        <a class="btn btn-secondary" href="#beta">View alerts &amp; tasks →</a>
+      </div>
+      <div class="dashboard-note">Sample values shown for illustration only.</div>
+    </div>
+  </div>
+</section>
+
+<section class="soon" id="coming-soon">
+  <div class="wrap">
+    <p class="kicker">Built for today. Building for tomorrow.</p>
+    <h2>More ways to grow, coming soon.</h2>
+    <p class="lead">Behavior Made is growing beyond the practice-management platform into tools for learning, fieldwork, clinical development, and owner support.</p>
+    <div class="soon-grid">
+      <div class="soon-card"><div class="soon-icon">🎓</div><h3>Behavior Made Academy</h3><p>CEUs, professional development, employer training, and practical learning made for people doing the work.</p></div>
+      <div class="soon-card"><div class="soon-icon">📋</div><h3>Experience Tracker</h3><p>Track supervised fieldwork, categories, supervision requirements, and progress without maintaining another spreadsheet.</p></div>
+      <div class="soon-card"><div class="soon-icon">🎯</div><h3>2,000-Hour Practicum</h3><p>A structured experience designed around the work that turns coursework into stronger clinical judgment and BCBA practice.</p></div>
+      <div class="soon-card"><div class="soon-icon">💬</div><h3>Consultation</h3><p>Sometimes you don't need another feature. You need a seasoned BCBA and practice owner who's dealt with the same problem.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="beta" id="beta">
+  <div class="wrap">
+    <div class="beta-box">
+      <p class="kicker">Founding Beta</p>
+      <h2>Put Behavior Made to work in your practice and help shape what comes next.</h2>
+      <p>We're inviting a small number of ABA organizations into private beta. We're especially interested in growing practices that have outgrown spreadsheets or disconnected systems but don't want enterprise-sized complexity.</p>
+      <p>Founding beta partners receive reduced pricing while working directly with us to test workflows, find friction, and shape what comes next.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="mailto:welcome@behaviormade.com?subject=Behavior%20Made%20Founding%20Beta&body=Hi%20Behavior%20Made!%0A%0ACompany%20name:%0AApprox.%20number%20of%20practitioners:%0ACurrent%20software:%0AWhat%20eats%20the%20most%20time%20in%20our%20practice:%0A">Talk to us about beta</a>
+        <a class="btn btn-secondary" href="https://app.behaviormade.com">Partner Login</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+  <Footer />
+</BaseLayout>
+
+<style>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.hero{display:grid;grid-template-columns:1.08fr .92fr;gap:56px;align-items:center;padding:72px 0 84px}
+.pill{display:inline-block;background:var(--mint);color:var(--deep);padding:8px 13px;border-radius:999px;font-size:.8rem;font-weight:850;letter-spacing:.06em;text-transform:uppercase}
+h1{font-size:clamp(3.1rem,6.8vw,6.35rem);line-height:.91;letter-spacing:-.064em;margin:22px 0}
+.hero-copy{font-size:1.18rem;color:var(--muted);max-width:700px}
+.hero-owner{font-weight:800;color:var(--deep);font-size:1.17rem;margin:0 0 15px}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.micro{font-size:.9rem;color:var(--muted);margin-top:14px}
+.hero-visual{position:relative;display:flex;justify-content:center}
+.hero-image-wrap{
+  width:min(100%,520px);
+  padding:12px;
+  border:1px solid var(--line);
+  border-radius:34px;
+  background:#fff;
+  box-shadow:0 24px 70px rgba(45,52,54,.10);
+}
+.hero-image{display:block;width:100%;border-radius:24px;aspect-ratio:16/10;object-fit:cover}
+.hero-tag{
+  position:absolute;
+  right:-4px;
+  bottom:-35px;
+  max-width:285px;
+  background:#fff;
+  border:1px solid var(--line);
+  border-radius:16px;
+  padding:15px 17px;
+  box-shadow:0 16px 40px rgba(45,52,54,.10);
+  font-weight:750;
+}
+.hero-tag strong{color:var(--deep)}
+
+section{padding:86px 0}
+.kicker{font-size:.8rem;font-weight:850;letter-spacing:.08em;text-transform:uppercase;color:var(--deep);margin:0 0 12px}
+h2{font-size:clamp(2.3rem,4.8vw,4.5rem);line-height:.99;letter-spacing:-.048em;margin:0;max-width:920px}
+.lead{font-size:1.16rem;color:var(--muted);max-width:800px;margin:20px 0 0}
+
+.owner-pain{background:var(--light)}
+.owner-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:start}
+.pain-list{display:grid;gap:12px}
+.pain-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px 20px;font-weight:720}
+.pain-card:nth-child(2n){transform:translateX(18px)}
+.pain-
+
+.grow{background:var(--dark);color:#fff}
+.grow .kicker{color:#9ED6D4}
+.grow .lead{color:#D5DEDF}
+.grow-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:58px;align-items:center}
+.quote-card{background:#394245;border:1px solid #4B5659;border-radius:24px;padding:32px;font-size:1.32rem;font-weight:760}
+.quote-card strong{color:#9ED6D4}
+
+.platform-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:38px}
+.feature{border:1px solid var(--line);border-radius:20px;padding:24px;min-height:190px;background:#fff}
+.feature .num{color:var(--teal);font-weight:900}
+.feature h3{margin:16px 0 8px;font-size:1.17rem}
+.feature p{color:var(--muted);margin:0}
+
+.bixly{background:linear-gradient(180deg,#fff 0%,#F6FAFA 100%)}
+.bixly-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.checks{display:grid;gap:11px;margin-top:26px}
+.check{display:flex;gap:10px;align-items:flex-start;color:#4F5E61;font-weight:650}
+.check:before{content:"✓";display:grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--mint);color:var(--deep);font-weight:900;flex:0 0 22px}
+.phone-stage{display:flex;justify-content:center;position:relative}
+.phone{
+  width:min(300px,75vw);
+  background:#171B1D;
+  border-radius:44px;
+  padding:13px;
+  box-shadow:0 30px 70px rgba(45,52,54,.20);
+  border:2px solid #4C5558;
+}
+.phone-screen{
+  background:#fff;
+  border-radius:32px;
+  overflow:hidden;
+  aspect-ratio:9/18.5;
+  position:relative;
+  padding:42px 17px 18px;
+}
+.phone-notch{position:absolute;z-index:2;top:8px;left:50%;transform:translateX(-50%);width:34%;height:20px;background:#171B1D;border-radius:12px}
+.mobile-note-head{font-size:1.04rem;font-weight:900;color:#17243A;margin-bottom:2px}
+.mobile-note-sub{font-size:.58rem;color:#6A7B93;margin-bottom:18px}
+.mobile-note-label{font-size:.64rem;font-weight:850;color:#52657E;margin-bottom:6px}
+.mobile-note-context{font-size:.58rem;line-height:1.45;color:#718198;margin-bottom:13px}
+.mobile-bixly-btn{
+  width:100%;border:0;border-radius:13px;background:var(--teal);color:#fff;
+  padding:12px 10px;font-size:.72rem;font-weight:900;margin-bottom:14px;
+  box-shadow:0 8px 18px rgba(74,157,155,.18)
+}
+.mobile-note-box{
+  border:1px solid #C9D8D3;border-radius:12px;padding:12px;
+  font-size:.57rem;line-height:1.52;color:#263348;min-height:238px;background:#fff
+}
+.mobile-note-foot{font-size:.54rem;line-height:1.4;color:#718198;margin-top:10px}
+.phone-callout{
+  position:absolute;
+  right:-44px;
+  bottom:70px;
+  max-width:235px;
+  background:#fff;
+  border:1px solid var(--line);
+  border-radius:16px;
+  padding:14px 16px;
+  box-shadow:0 14px 38px rgba(45,52,54,.10);
+  font-size:.92rem;
+}
+.phone-callout strong{color:var(--deep)}
+
+.overview{background:var(--light)}
+.overview-shell{margin-top:34px;background:#fff;border:1px solid var(--line);border-radius:28px;padding:26px;box-shadow:0 20px 55px rgba(45,52,54,.07)}
+.overview-top{display:flex;justify-content:space-between;gap:20px;align-items:flex-end;margin-bottom:18px}
+.overview-title h3{font-size:1.65rem;margin:0}
+.overview-title p{margin:4px 0 0;color:var(--muted)}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);border-radius:20px;overflow:hidden}
+.kpi{padding:22px 20px;min-height:164px;border-right:1px solid var(--line)}
+.kpi:last-child{border-right:0}
+.kpi-label{font-size:.78rem;font-weight:850;letter-spacing:.03em;color:#5C6D85;text-transform:uppercase}
+.kpi-value{font-size:2.35rem;line-height:1;font-weight:900;margin:14px 0 12px;letter-spacing:-.04em}
+.good{color:#278B7E;font-weight:800}
+.watch{color:#C98027;font-weight:800}
+.critical{color:var(--berry);font-weight:800}
+.small{font-size:.9rem;color:#5E708A;font-weight:650}
+.statusbar{margin-top:14px;border-radius:16px;padding:16px 18px;background:#F0F8F7;display:flex;justify-content:space-between;gap:20px;align-items:center}
+.statusbar strong{color:var(--deep)}
+.statusbar span{color:var(--muted)}
+.dashboard-note{margin-top:12px;color:var(--muted);font-size:.88rem}
+
+.soon{text-align:center}
+.soon h2,.soon .lead{margin-left:auto;margin-right:auto}
+.soon-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:38px;text-align:left}
+.soon-card{border:1px solid var(--line);border-radius:22px;padding:24px;background:#fff;min-height:220px}
+.soon-card:nth-child(1){background:#F4FAFA}
+.soon-card:nth-child(2){background:#F8FAF4}
+.soon-card:nth-child(3){background:#FCF7F0}
+.soon-card:nth-child(4){background:#FCF3F5}
+.soon-icon{font-size:1.7rem}
+.soon-card h3{margin:15px 0 8px}
+.soon-card p{margin:0;color:var(--muted)}
+
+.beta{padding-top:24px}
+.beta-box{background:var(--mint);border-radius:30px;padding:52px;position:relative;overflow:hidden}
+.beta-box:after{content:"";position:absolute;width:260px;height:260px;border-radius:50%;background:var(--coral);opacity:.18;right:-90px;bottom:-160px}
+.beta-box p{max-width:780px;color:#506063}
+.beta-box .actions{position:relative;z-index:1}
+
+
+.
+
+
+@media(max-width:930px){
+  .hero,.owner-grid,.grow-grid,.bixly-grid{grid-template-columns:1fr}
+  .hero{padding-top:45px}
+  .hero-visual{margin-top:10px}
+  .hero-tag{right:18px}
+  .platform-grid{grid-template-columns:1fr 1fr}
+  .soon-grid{grid-template-columns:1fr 1fr}
+  .kpis{grid-template-columns:1fr 1fr}
+  .kpi:nth-child(2){border-right:0}
+  .kpi:nth-child(-n+2){border-bottom:1px solid var(--line)}
+}
+@media(max-width:650px){
+  
+  
+  
+  .navlinks a:not(.btn){display:none}
+  .navlinks 
+  .navlinks 
+  h1{font-size:clamp(3rem,15vw,4.6rem)}
+  section{padding:62px 0}
+  .hero{padding-bottom:62px}
+  .hero-tag{position:static;max-width:none;margin-top:12px}
+  .pain-card:nth-child(2n){transform:none}
+  .platform-grid,.soon-grid,.kpis{grid-template-columns:1fr}
+  .kpi{border-right:0;border-bottom:1px solid var(--line)}
+  .kpi:last-child{border-bottom:0}
+  .statusbar{align-items:flex-start;flex-direction:column}
+  .phone-callout{position:static;margin-top:16px;max-width:100%}
+  .beta-box{padding:34px 24px}
+  .
+}
+
+  #grow .section-copy,
+  #grow .section-copy p {
+    color: var(--muted);
+  }
+
+  #grow .callout,
+  #grow .callout strong {
+    color: #fff;
+  }
+
+  #grow .callout .accent,
+  #grow .callout em {
+    color: #9EDAD8;
+  }
+</style>

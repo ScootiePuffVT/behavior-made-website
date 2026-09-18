@@ -1,0 +1,37 @@
+---
+const { home = false } = Astro.props;
+
+const homeHref = home ? '#top' : '/';
+const platformHref = home ? '#platform' : '/#platform';
+const betaHref = home ? '#beta' : '/#beta';
+---
+
+<header>
+  <div class="wrap">
+    <nav aria-label="Main navigation">
+      <a href={homeHref}>
+        <img
+          class="logo"
+          src="/images/behavior-made-logo.png"
+          alt="Behavior Made"
+        />
+      </a>
+
+      <div class="navlinks">
+        <a href={platformHref}>Platform</a>
+        <a href="/demo.html">Demo</a>
+        <a href="/blog/">Blog</a>
+        <a href="https://academy.behaviormade.com">Academy</a>
+        <a
+          class="btn btn-secondary"
+          href="https://app.behaviormade.com"
+        >
+          Partner Login
+        </a>
+        <a class="btn btn-primary" href={betaHref}>
+          Join the Beta
+        </a>
+      </div>
+    </nav>
+  </div>
+</header>

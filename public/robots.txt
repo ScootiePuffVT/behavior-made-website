@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://behaviormade.com/sitemap.xml
